@@ -1,0 +1,29 @@
+[
+    {
+        "candidate": "samihan deshmukh",
+        "result": {
+            "score": 3,
+            "total": 5,
+            "percentage": 60.0,
+            "status": "PASS"
+        }
+    },
+    {
+        "candidate": "jayesh solanke ",
+        "result": {
+            "score": 1,
+            "total": 5,
+            "percentage": 20.0,
+            "status": "FAIL"
+        }
+    },
+    {
+        "candidate": "samihan deshmukh",
+        "result": {
+            "score": 24,
+            "total": 30,
+            "percentage": 80.0,
+            "status": "PASS"
+        }
+    }
+]
